@@ -1,0 +1,27 @@
+# Dependencies & Build Outputs
+node_modules/
+dist/
+android/app/build/
+android/build/
+android/.gradle/
+android/local.properties
+android/app/src/main/assets/public/
+*.iml
+
+# Secrets & Signing Keystores (NEVER commit!)
+.env
+.env.*
+!.env.example
+*.jks
+*.keystore
+*firebase-adminsdk*.json
+serviceAccountKey.json
+razorpay-keys.env
+*.pem
+*.key
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+*.log
