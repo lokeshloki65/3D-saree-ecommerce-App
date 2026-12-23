@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Kaavya Silks</string>
+    <string name="title_activity_main">Kaavya Silks</string>
+    <string name="package_name">com.innovationhacks.kaavyasilks</string>
+    <string name="custom_url_scheme">com.innovationhacks.kaavyasilks</string>
+</resources>

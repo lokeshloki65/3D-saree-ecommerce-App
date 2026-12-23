@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Strictly NoActionBar across ALL theme aliases with pure Royal Burgundy windowBackground.
+         Permanently eliminates native Android ActionBar ("Kaa...") & stretched splash strip on Android 7->16! -->
+    <style name="AppTheme" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+        <item name="colorPrimary">#5B1024</item>
+        <item name="colorPrimaryDark">#1A060C</item>
+        <item name="colorAccent">#D4A548</item>
+        <item name="android:windowBackground">#1A060C</item>
+        <item name="android:statusBarColor">#1A060C</item>
+        <item name="android:navigationBarColor">#1A060C</item>
+    </style>
+
+    <style name="AppTheme.NoActionBar" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+        <item name="colorPrimary">#5B1024</item>
+        <item name="colorPrimaryDark">#1A060C</item>
+        <item name="colorAccent">#D4A548</item>
+        <item name="android:windowBackground">#1A060C</item>
+        <item name="android:statusBarColor">#1A060C</item>
+        <item name="android:navigationBarColor">#1A060C</item>
+        <item name="android:background">@null</item>
+    </style>
+
+    <style name="AppTheme.NoActionBarLaunch" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+        <item name="colorPrimary">#5B1024</item>
+        <item name="colorPrimaryDark">#1A060C</item>
+        <item name="colorAccent">#D4A548</item>
+        <item name="android:windowBackground">#1A060C</item>
+        <item name="android:statusBarColor">#1A060C</item>
+        <item name="android:navigationBarColor">#1A060C</item>
+        <item name="android:background">@null</item>
+    </style>
+
+</resources>
